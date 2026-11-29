@@ -4,10 +4,9 @@ This file tracks chemical elements used or planned for the mod. Each element is 
 
 ## Progress
 
-- **Implemented as standalone elemental materials:** 38 / 118
-- **Completion:** 32.2%
-- **Not yet implemented as standalone elemental materials:** 80
-- Hydrogen (H), Nitrogen (N), and Oxygen (O) remain tracked as requested, even though standalone elemental forms have not yet been found.
+- **Implemented / represented in gameplay:** 41 / 118
+- **Completion:** 34.7%
+- **Not yet implemented / represented:** 77
 
 ## Element list
 
@@ -49,21 +48,21 @@ This file tracks chemical elements used or planned for the mod. Each element is 
 | Hafnium | Hf | Refined item |
 | Tantalum | Ta | Powder and rod items |
 | Zirconium | Zr | Rod item |
-| Niobium | Nb | Refined item (file currently labels its symbol as “Mb”; chemical symbol corrected here) |
+| Niobium | Nb | Refined item |
 | Vanadium | V | Rod item |
-| Hydrogen | H | Tracked by request; no standalone elemental material found yet |
-| Nitrogen | N | Tracked by request; no standalone elemental material found yet |
-| Oxygen | O | Tracked by request; no standalone elemental material found yet |
+| Hydrogen | H | Vanilla hydrogen liquid |
+| Nitrogen | N | Represented by nitric oxide (NO) |
+| Oxygen | O | Air gas liquid |
 
 ## Recent additions detected
 
-- **Niobium (Nb):** `content/items/refined/refined-niobium.hjson`. The file's display name says Niobium, but its name field currently uses the incorrect symbol “Mb”; the correct chemical symbol is **Nb**.
+- **Niobium (Nb):** `content/items/refined/refined-niobium.hjson`.
 - **Vanadium (V):** `content/items/refined/vanadium-rod.hjson`. Its source chain includes vanadiferous ore and vanadium residue.
 
 ## Counting rules
 
-- Only standalone elemental materials count toward the **38 implemented** total.
-- Hydrogen, nitrogen, and oxygen are included in the tracker, but are not counted as implemented until standalone elemental forms are added.
-- Air, water, acids, oxides, salts, ores, and other compounds or mixtures do not count as standalone elemental forms.
+- An element counts when it is implemented or represented as a usable material in the mod, including an existing vanilla material the mod uses.
+- Hydrogen counts through vanilla hydrogen; oxygen counts through the air gas liquid; nitrogen counts through nitric oxide (NO), even though nitric oxide is a compound rather than elemental nitrogen.
+- Compounds, ores, alloys, and intermediates do not count as additional elements; a compound only represents an element when explicitly used as that element's gameplay material.
 - Ore blocks and ore chunks are not counted as elements by themselves.
 - Recheck this file against `content/items/` and `content/liquids/` whenever new elemental materials are added.
