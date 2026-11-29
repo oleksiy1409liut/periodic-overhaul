@@ -20,7 +20,7 @@
       craftTime: 120
 
     outputLiquids: [petroleum/0.2,refinery-gas/0.2,heavy-oil/0.35],
-    outputItem: bitumen/1
+    outputItems: [bitumen/1,vanadium-residue/1]
 
     size: 5,
     health: 650,
