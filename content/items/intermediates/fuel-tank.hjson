@@ -1,0 +1,13 @@
+{
+type: material
+name: Fuel Tank
+description: Stores fuel or liquid, made from advanced material.
+cost: 2.5
+color: 313131
+research: niobium-titanium-aluminium-alloy
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
