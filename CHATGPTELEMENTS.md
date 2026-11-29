@@ -1,18 +1,17 @@
 # Periodic Overhaul — Element Tracker
 
-This file tracks **chemical elements implemented in the mod**, not ores, alloys, compounds, or intermediate materials. An element is counted once even if it has multiple forms.
+This file tracks chemical elements used or planned for the mod. Each element is listed once; ores, alloys, compounds, and intermediate materials do not count as separate elements.
 
 ## Progress
 
-- **Implemented:** 33 / 118
-- **Completion:** 28.2%
-- **Remaining:** 85
+- **Implemented as an elemental material:** 36 / 118
+- **Completion:** 30.5%
+- **Not yet implemented as a standalone elemental material:** 82
+- **Also tracked from now on:** Hydrogen (H), Nitrogen (N), and Oxygen (O). These are included in this list as requested, but the current repository does not appear to contain standalone elemental materials for them yet.
 
-> Counts are based on the element definitions identified in the repository during this review. Some elements have multiple item/liquid forms; those are not counted twice.
+## Element list
 
-## Implemented elements
-
-| Element | Symbol | Representation found |
+| Element | Symbol | Current representation / status |
 |---|---:|---|
 | Aluminium | Al | Item |
 | Beryllium | Be | Item |
@@ -46,11 +45,18 @@ This file tracks **chemical elements implemented in the mod**, not ores, alloys,
 | Titanium | Ti | Item |
 | Tungsten | W | Item |
 | Zinc | Zn | Item |
-| Barium | Ba | Item |
+| Barium | Ba | Refined item |
+| Hafnium | Hf | Refined item |
+| Tantalum | Ta | Powder and rod items |
+| Zirconium | Zr | Rod item |
+| Hydrogen | H | Tracked by request; no standalone elemental material found yet |
+| Nitrogen | N | Tracked by request; no standalone elemental material found yet |
+| Oxygen | O | Tracked by request; no standalone elemental material found yet |
 
-## Notes
+## Counting rules
 
-- Ore blocks and ore chunks are not counted as elements on their own.
-- Compounds such as oxides, salts, acids, alloys, and electronic components are not counted as separate elements.
-- The representation column records the primary elemental definition identified; it does not list every compound or intermediate containing that element.
-- Recheck this tracker against content/items/ and content/liquids/ whenever new elemental definitions are added.
+- Only standalone elemental materials count toward the **36 implemented** total.
+- Hydrogen, nitrogen, and oxygen are included in the tracker now, but are not counted as implemented until standalone elemental forms are added.
+- Air, water, acids, oxides, salts, ores, and other compounds or mixtures do not count as standalone elemental forms.
+- Ore blocks and ore chunks are not counted as elements by themselves.
+- Recheck this file against `content/items/` and `content/liquids/` when new elemental materials are added.
