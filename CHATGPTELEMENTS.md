@@ -4,10 +4,10 @@ This file tracks chemical elements used or planned for the mod. Each element is 
 
 ## Progress
 
-- **Implemented as an elemental material:** 36 / 118
-- **Completion:** 30.5%
-- **Not yet implemented as a standalone elemental material:** 82
-- **Also tracked from now on:** Hydrogen (H), Nitrogen (N), and Oxygen (O). These are included in this list as requested, but the current repository does not appear to contain standalone elemental materials for them yet.
+- **Implemented as standalone elemental materials:** 38 / 118
+- **Completion:** 32.2%
+- **Not yet implemented as standalone elemental materials:** 80
+- Hydrogen (H), Nitrogen (N), and Oxygen (O) remain tracked as requested, even though standalone elemental forms have not yet been found.
 
 ## Element list
 
@@ -49,14 +49,21 @@ This file tracks chemical elements used or planned for the mod. Each element is 
 | Hafnium | Hf | Refined item |
 | Tantalum | Ta | Powder and rod items |
 | Zirconium | Zr | Rod item |
+| Niobium | Nb | Refined item (file currently labels its symbol as “Mb”; chemical symbol corrected here) |
+| Vanadium | V | Rod item |
 | Hydrogen | H | Tracked by request; no standalone elemental material found yet |
 | Nitrogen | N | Tracked by request; no standalone elemental material found yet |
 | Oxygen | O | Tracked by request; no standalone elemental material found yet |
 
+## Recent additions detected
+
+- **Niobium (Nb):** `content/items/refined/refined-niobium.hjson`. The file's display name says Niobium, but its name field currently uses the incorrect symbol “Mb”; the correct chemical symbol is **Nb**.
+- **Vanadium (V):** `content/items/refined/vanadium-rod.hjson`. Its source chain includes vanadiferous ore and vanadium residue.
+
 ## Counting rules
 
-- Only standalone elemental materials count toward the **36 implemented** total.
-- Hydrogen, nitrogen, and oxygen are included in the tracker now, but are not counted as implemented until standalone elemental forms are added.
+- Only standalone elemental materials count toward the **38 implemented** total.
+- Hydrogen, nitrogen, and oxygen are included in the tracker, but are not counted as implemented until standalone elemental forms are added.
 - Air, water, acids, oxides, salts, ores, and other compounds or mixtures do not count as standalone elemental forms.
 - Ore blocks and ore chunks are not counted as elements by themselves.
-- Recheck this file against `content/items/` and `content/liquids/` when new elemental materials are added.
+- Recheck this file against `content/items/` and `content/liquids/` whenever new elemental materials are added.
