@@ -193,6 +193,20 @@ jsonRecipes: [
         craftTime: 120  # = 3 seconds
         unlocked: true
     }
+    {
+        name: bromine1
+        input: {
+            items: []
+            liquids: ["water/0.6"]
+            power: 0.25
+        }
+        output: {
+            items: ["residue/1"]
+            liquids: ["bromine/0.4"]
+        }
+        craftTime: 120  # = 3 seconds
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
