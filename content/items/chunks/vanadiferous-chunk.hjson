@@ -1,0 +1,13 @@
+{
+type: material
+name: Vanadiferous Chunk
+description: Chunk of Titanium-Iron-Vanadium bearing ore found underground.
+cost: 0.0
+color: 9d7f7f
+research: industrial-drilling-rig
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
