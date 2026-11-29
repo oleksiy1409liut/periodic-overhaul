@@ -478,6 +478,20 @@ jsonRecipes: [
         craftTime: 120  # = 1.5 second
         unlocked: true
     }
+    {
+        name: NbTiAl-alloy1
+        input: {
+            items: ["titanium/1", "refined-niobium/2", "refined-aluminium/1"]
+            liquids: ["hot-air/0.2"]
+            power: 0.5
+        }
+        output: {
+            items: ["niobium-titanium-aluminium-alloy/5"]
+            liquids: []
+        }
+        craftTime: 180  # = 1.5 second
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
