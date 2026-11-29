@@ -333,6 +333,20 @@ jsonRecipes: [
         craftTime: 120  # = 3.333 seconds
         unlocked: true
     }
+    {
+        name: nitric-acid
+        input: {
+            items: []
+            liquids: ["nitrogen-dioxide/0.3", "hydrogen/0.2"]
+            power: 0.4
+        }
+        output: {
+            items: []
+            liquids: ["nitric-acid/0.6]
+        }
+        craftTime: 120  # = 3.333 seconds
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
