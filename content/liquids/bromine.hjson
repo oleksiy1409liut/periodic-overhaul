@@ -1,0 +1,15 @@
+name: Bromine (Br)
+description: i meant to make boron its actual state but made it a liquid
+heatCapacity: 0.05
+explosiveness: 0
+viscosity: 0.2
+temperature: 0.3
+coolant: false
+gas: false
+color: 313131
+flammability: 0.2
+gasColor: 313131
+barColor: 313131
+incinerable: false
+lightColor: 1d1d23
+research: water
