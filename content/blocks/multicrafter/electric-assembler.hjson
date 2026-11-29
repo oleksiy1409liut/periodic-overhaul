@@ -341,6 +341,21 @@ jsonRecipes: [
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
     }
+    {
+        name: fuel-tank
+        input: {
+            items: ["niobium-titanium-aluminium-alloy/2", "stainless-steel-plate/1"]
+            liquids: ["polymer-resin/0.1"]
+            power: 0.5
+        }
+        output: {
+            items: ["fuel-tank/1"]
+        }
+        craftTime: 120  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
