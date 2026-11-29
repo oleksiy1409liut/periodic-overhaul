@@ -450,6 +450,20 @@ jsonRecipes: [
         craftTime: 240  # = 1.5 second
         unlocked: true
     }
+    {
+        name: refined-niobium
+        input: {
+            items: ["coltan-residue/4"]
+            liquids: ["hot-air/0.2", "nitric-acid/0.1"]
+            power: 0.7
+        }
+        output: {
+            items: ["refined-niobium/2", "residue/1"]
+            liquids: []
+        }
+        craftTime: 90  # = 1.5 second
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
