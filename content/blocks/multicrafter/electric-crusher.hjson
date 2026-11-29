@@ -180,6 +180,19 @@ jsonRecipes: [
         craftTime: 100  # = 1.75 seconds
         unlocked: true
     }
+    {
+        name: crush-vanadiferic-chunk1
+        input: {
+            items: ["vanadiferous-chunk/5"]
+            liquids: ["nitric-acid/0.1"]
+            power: 0.25
+        }
+        output: {
+            items: ["vanadium-residue/2", "residue/1", "titanium-residue/1"]
+        }
+        craftTime: 150  # = 1.75 seconds
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
