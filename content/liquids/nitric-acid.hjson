@@ -1,0 +1,15 @@
+name: Nitric Acid (HNO2)
+description: stinky hot air
+heatCapacity: 0
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.3
+coolant: false
+gas: false
+color: ffffff
+flammability: 0.3
+gasColor: ffffff
+barColor: ffffff
+incinerable: false
+lightColor: ffffff
+research: nitric-acid
