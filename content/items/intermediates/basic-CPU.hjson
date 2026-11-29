@@ -1,0 +1,13 @@
+{
+type: material
+name: Basic CPU
+description: Used in computers to process images alongside other parts, heavy credit to fake_inxie_ratzey (inxie nyashi) for the sprite, i just changed up some color and tiny detail.
+cost: 3.0
+color: 6aa95e
+research: advanced-circuit-board
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
