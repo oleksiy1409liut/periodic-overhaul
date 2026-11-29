@@ -326,6 +326,21 @@ jsonRecipes: [
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
     }
+    {
+        name: heat-shielding-tile
+        input: {
+            items: ["plastic-bar/2", "stainless-steel-plate/1", "sulfur-chunk/1"]
+            liquids: ["polymer-resin/0.2"]
+            power: 0.5
+        }
+        output: {
+            items: ["heat-shielding-tile/4"]
+        }
+        craftTime: 180  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
