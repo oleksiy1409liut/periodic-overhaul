@@ -455,13 +455,27 @@ jsonRecipes: [
         input: {
             items: ["coltan-residue/4"]
             liquids: ["hot-air/0.2", "nitric-acid/0.1"]
-            power: 0.7
+            power: 0.3
         }
         output: {
             items: ["refined-niobium/2", "residue/1"]
             liquids: []
         }
         craftTime: 90  # = 1.5 second
+        unlocked: true
+    }
+    {
+        name: titanium
+        input: {
+            items: ["titanium-residue/2"]
+            liquids: ["hot-air/0.2", "sulfuric-acid/0.1", "chlorine/0.2"]
+            power: 0.5
+        }
+        output: {
+            items: ["titanium/1", "residue/1"]
+            liquids: []
+        }
+        craftTime: 120  # = 1.5 second
         unlocked: true
     }
 ]
