@@ -1,0 +1,13 @@
+{
+type: material
+name: RAM Stick
+description: A stick of revolutionary Random Access Mmemory circuitry, stores like 2gb of it, with 3 you may run minecraft, with 2 you could get mindustry/factorio.
+cost: 5.5
+color: 6aa95e
+research: advanced-circuit-board
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
