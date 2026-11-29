@@ -1,0 +1,13 @@
+{
+type: material
+name: Graphite Rod
+description: ooooh nucleary
+cost: 2.5
+color: 8175a5
+research: coal
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
