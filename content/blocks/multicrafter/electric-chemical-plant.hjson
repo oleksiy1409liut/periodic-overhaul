@@ -342,7 +342,7 @@ jsonRecipes: [
         }
         output: {
             items: []
-            liquids: ["nitric-acid/0.6]
+            liquids: ["nitric-acid/0.6"]
         }
         craftTime: 120  # = 3.333 seconds
         unlocked: true
