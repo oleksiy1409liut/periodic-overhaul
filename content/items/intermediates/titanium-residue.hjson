@@ -1,0 +1,13 @@
+{
+type: material
+name: Titanium Residue
+description: Byproduct of vanadiferous chunk processing.
+cost: 0.0
+color: 9a947e
+research: vanadiferous-chunk
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
