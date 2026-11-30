@@ -1,0 +1,13 @@
+{
+type: material
+name: AntiDecay Cell (ADC)
+description: Uses unnatural properties of its base materials to stop the radioactive decay of highly unstable elements/isotopes/items, letting you contain and move them around rather safely.
+cost: 7.5
+color: 8175a5
+research: neodymium-cylinder
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
