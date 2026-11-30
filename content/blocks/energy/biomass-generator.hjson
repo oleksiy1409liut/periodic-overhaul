@@ -1,0 +1,24 @@
+name: Biomass Generator
+description: Specialized energy generator that operates on wood, doesnt produce much energy but could be used as an emergency source.
+type: ConsumeGenerator
+health: 400
+size: 2
+hasPower: true
+hasLiquids: true
+liquidCapacity: 600
+powerProduction: 0.5
+itemDuration: 90
+
+consumes: {
+items: [
+  wood/1
+]
+}
+category: power
+research: steam-turbine
+requirements: [
+steel-plate/20
+steel-magnet/1
+copper-coil/5
+iron-plate/10
+]
