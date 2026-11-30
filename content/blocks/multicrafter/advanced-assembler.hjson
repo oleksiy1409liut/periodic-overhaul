@@ -1,0 +1,108 @@
+# Mandatory, defines the block as a multicrafter
+type: MultiCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Advanced Assembler"
+description: "Better than the electric assembler, but works only for more complex recipes like electronics."
+size: 4
+itemCapacity: 60
+liquidCapacity: 600
+health: 650
+
+# The library specific variables
+jsonRecipes: [
+    {
+        name: lead-acid-battery
+        input: {
+            items: ["porous-separator/2", "lead-electrode/2", "lead/4", "steel-plate/2", "ceramic/4", "cobalt-powder/1"]
+            liquids: ["sulfuric-acid/0.15"]
+            power: 0.25
+        }
+        output: {
+            items: ["lead-acid-battery/1"]
+        }
+        craftTime: 210  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+    {
+        name: electric-engine
+        input: {
+            items: ["steel-plate/4", "solder-coil/1", "copper-coil/1", "aluminium-capacitor/1", "ferrosilicon/2"]
+            liquids: ["heavy-oil/0.1"]
+            power: 0.25
+        }
+        output: {
+            items: ["electric-engine/1"]
+        }
+        craftTime: 220  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+    {
+        name: circuit-parts1
+        input: {
+            items: ["integrated-circuit/1", "vacuum-tube/1", "diode/1", "aluminium-silicon-transistor/1", "aluminium-capacitor/1", "resistor/1"]
+            liquids: []
+            power: 0.15
+        }
+        output: {
+            items: ["circuit-parts/1"]
+        }
+        craftTime: 50  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+    {
+        name: advanced-circuit-board
+        input: {
+            items: ["empty-circuit-board/1", "copper-coil/1", "plastic-bar/1", "gold-ingot/1"]
+            liquids: ["solder/0.25"]
+            power: 0.25
+        }
+        output: {
+            items: ["advanced-circuit-board/1"]
+        }
+        craftTime: 200  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+        {
+        name: printed-circuit-board1
+        input: {
+            items: ["advanced-circuit-board/1", "basic-memory-circuit/1", "circuit-parts/2"]
+            liquids: ["solder/0.25"]
+            power: 0.3
+        }
+        output: {
+            items: ["printed-circuit-board/1"]
+        }
+        craftTime: 260  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+         {
+        name: data-card1
+        input: {
+            items: ["plastic-bar/2", "steel-plate/1", "copper-coil/1"]
+            liquids: []
+            power: 0.5
+        }
+        output: {
+            items: ["data-card/4"]
+        }
+        craftTime: 90  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+]
+
+# Back to the default game variables
+requirements: ["stainless-steel-plate/48", "copper-coil/15", "solder-coil/5", "refined-niobium/10", "printed-circuit-board/1"]
+category: "crafting"
