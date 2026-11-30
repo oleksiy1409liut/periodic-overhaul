@@ -20,7 +20,7 @@
       craftTime: 420
 
     outputLiquids: [water/0.5, bromine/0.05],
-    outputItemm: residue/1
+    outputItems: [residue/1, gold-powder/2]
 
     size: 3,
     health: 450,
