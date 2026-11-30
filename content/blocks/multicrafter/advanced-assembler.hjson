@@ -12,7 +12,7 @@ health: 650
 # The library specific variables
 jsonRecipes: [
     {
-        name: lead-acid-battery
+        name: lead-acid-battery2
         input: {
             items: ["porous-separator/2", "lead-electrode/2", "lead/4", "steel-plate/2", "ceramic/4", "cobalt-powder/1"]
             liquids: ["sulfuric-acid/0.15"]
@@ -27,7 +27,7 @@ jsonRecipes: [
         unlocked: true
     }
     {
-        name: electric-engine
+        name: electric-engine2
         input: {
             items: ["steel-plate/4", "solder-coil/1", "copper-coil/1", "aluminium-capacitor/1", "ferrosilicon/2"]
             liquids: ["heavy-oil/0.1"]
@@ -42,7 +42,7 @@ jsonRecipes: [
         unlocked: true
     }
     {
-        name: circuit-parts1
+        name: circuit-parts2
         input: {
             items: ["integrated-circuit/1", "vacuum-tube/1", "diode/1", "aluminium-silicon-transistor/1", "aluminium-capacitor/1", "resistor/1"]
             liquids: []
@@ -57,7 +57,7 @@ jsonRecipes: [
         unlocked: true
     }
     {
-        name: advanced-circuit-board
+        name: advanced-circuit-board2
         input: {
             items: ["empty-circuit-board/1", "copper-coil/1", "plastic-bar/1", "gold-ingot/1"]
             liquids: ["solder/0.25"]
@@ -72,7 +72,7 @@ jsonRecipes: [
         unlocked: true
     }
         {
-        name: printed-circuit-board1
+        name: printed-circuit-board2
         input: {
             items: ["advanced-circuit-board/1", "basic-memory-circuit/1", "circuit-parts/2"]
             liquids: ["solder/0.25"]
@@ -87,7 +87,7 @@ jsonRecipes: [
         unlocked: true
     }
          {
-        name: data-card1
+        name: data-card2
         input: {
             items: ["plastic-bar/2", "steel-plate/1", "copper-coil/1"]
             liquids: []
