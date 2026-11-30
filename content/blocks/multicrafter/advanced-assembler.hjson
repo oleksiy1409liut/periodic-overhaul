@@ -101,6 +101,36 @@ jsonRecipes: [
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
     }
+    {
+        name: encapsulated-CPU
+        input: {
+            items: ["integrated-circuit/1", "advanced-circuit-board/1", "refined-magnesium/2"]
+            liquids: ["polymer-resin/0.4"]
+            power: 0.6
+        }
+        output: {
+            items: ["encapsulated-CPU/1"]
+        }
+        craftTime: 150  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+    {
+        name: basic-CPU
+        input: {
+            items: ["encapsulated-CPU/4", "copper-coil/2", "aluminium-oxide/2"]
+            liquids: ["polymer-resin/0.1"]
+            power: 0.6
+        }
+        output: {
+            items: ["basic-CPU/4"]
+        }
+        craftTime: 180  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
