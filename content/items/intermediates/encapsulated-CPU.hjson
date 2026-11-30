@@ -1,0 +1,13 @@
+{
+type: material
+name: Encapsulated CPU (ECPU)
+description: Unfinished CPU, heavy credit to fake_inxie_ratzey (Inxie Nyashi) for the sprite, i just changed up the colors and tiny detail.
+cost: 3.0
+color: a1b1d0
+research: advanced-circuit-board
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
