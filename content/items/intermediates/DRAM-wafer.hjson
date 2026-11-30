@@ -1,0 +1,13 @@
+{
+type: material
+name: DRAM Wafer
+description: ok
+cost: 5.5
+color: eab678
+research: N-P-wafers
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
