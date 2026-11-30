@@ -1,0 +1,36 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Gold Sieve",
+    description: "Sifts through industrial amounts of dirty water with coagulant to separate and produce gold, produces residue and tiny bromine byproduct.",
+    rotate: true,
+    rotateDraw: true,
+    liquidCapacity: 200
+    liquidOutputDirections: [1,3,4],
+
+      "consumes": {
+      power: 0.5
+      liquids: [
+        dirty-water/1
+      ]
+      items: [
+        purified-cellulose/1
+      ]
+      },
+      craftTime: 420
+
+    outputLiquids: [water/0.5, bromine/0.05],
+    outputItemm: residue/1
+
+    size: 3,
+    health: 450,
+
+    requirements: [
+        "stainless-steel-plate/32",
+        "bronze-plate/20",
+        "refined-nickel/10",
+        "solder-coil/5",
+        "copper-coil/5",
+        "iron-plate/10",
+    ],
+}
