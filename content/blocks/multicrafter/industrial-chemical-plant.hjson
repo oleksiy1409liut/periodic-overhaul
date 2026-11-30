@@ -63,7 +63,7 @@ jsonRecipes: [
             power: 0.5
         }
         output: {
-            items: ["residue/2", "cobalt-residue/1", "rhenium-residue/1", "aluminium-powder/1", "cadmium-powder/1", "tin-powder/1"]
+            items: ["residue/2", "cobalt-residue/1", "rhenium-residue/1", "aluminium-powder/1", "cadmium-powder/1", "tin-powder/1", "gold-powder/1"]
             liquids: ["water/0.4"]
         }
         craftTime: 180  # = 3 seconds
@@ -72,7 +72,7 @@ jsonRecipes: [
     {
         name: centrifuge-residue
         input: {
-            items: ["purified-cellulose/2", "residue/60"]
+            items: ["purified-cellulose/2", "residue/75"]
             liquids: ["hot-air/0.2", "ozone/0.2", "distilled-water/0.3"]
             power: 0.6
         }
