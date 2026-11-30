@@ -131,6 +131,36 @@ jsonRecipes: [
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
     }
+    {
+        name: DRAM-wafer1
+        input: {
+            items: ["N-P-wafers/3", "refined-hafnium/1", "silicon-wafer/1", "gold-powder/1", "copper-coil/1"]
+            liquids: ["polymer-resin/0.3"]
+            power: 1.2
+        }
+        output: {
+            items: ["DRAM-wafer/2"]
+        }
+        craftTime: 240  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
+    {
+        name: RAM-stick1
+        input: {
+            items: ["DRAM-wafer/1", "advanced-circuit-board/1", "gold-powder/2"]
+            liquids: ["solder/0.25", "polymer-resin/0.2"]
+            power: 0.8
+        }
+        output: {
+            items: ["RAM-stick/1"]
+        }
+        craftTime: 180  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
