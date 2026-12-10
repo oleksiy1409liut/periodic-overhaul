@@ -161,6 +161,21 @@ jsonRecipes: [
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
     }
+    {
+        name: superconducting-magnet-wire
+        input: {
+            items: ["copper/2", "refined-niobium/1", "titanium/1", "high-purity-silicon/1"]
+            liquids: []
+            power: 0.6
+        }
+        output: {
+            items: ["superconducting-magnet-wire/1"]
+        }
+        craftTime: 180  # = 3.5 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
