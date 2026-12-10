@@ -1,0 +1,13 @@
+{
+type: material
+name: Superconducting Magnet Wire (SMW)
+description: Used in electromagnmetic containment cells.
+cost: 2.5
+color: eab678
+research: refined-niobium
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
