@@ -4,10 +4,11 @@ description:
 inspired by the periodic madness factorio mod
 DOESNT WORK WITH VANILLA MAPS
 THIS MOD IS UNFINISHED
+THIS IS A UNFINISHED BRANCH
 '''
 author: "oleksiy, credits to polish subfarm for some sprites"
 minGameVersion: 150
-version: "0.14"
+version: "0.14P"
 displayName: "[P]eri[O]di[C] [O]verh[Au]l"
 subtitle: "ok"
 dependencies: ["multicrafter", "linked-logistics-v2", "pollution"]
