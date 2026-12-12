@@ -1,0 +1,29 @@
+type: TileGrower
+name: "Grass Sprinkler"
+description: "When fed water and wood pulp it grows grass in a 10 tile radius, good for reclaiming grass from pollution."
+category: crafting
+size: 2
+health: 300
+requirements: [steel-plate/20, plastic-bar/5, basic-epoxy-resin/10, copper-coil/2]
+pollutionPerTick: -0.01
+
+consumes: {
+  items: [wood/1]
+  liquids: [
+    water/0.5
+  ]
+  power: 0.25
+}
+craftTime: 150
+
+growBlocks: [grass]    # floors, ores, static walls or 1x1 buildings
+growRange: 10               # tiles from the block's center
+growCooldown: 300            # ticks of running between growths
+growAmount: 1                # things per growth
+growRandom: true            # false = spread outward from itself; true = anywhere in range
+growUnderBuildings: true
+
+# optional outputs besides outputItems / outputLiquids:
+# powerProduction: 0.5       # power per tick
+# heatOutput: 4              # heat for adjacent heat-using blocks
+# pollutionPerTick: -0.05    # negative removes pollution while running
