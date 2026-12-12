@@ -8,6 +8,7 @@ hasLiquids: true
 liquidCapacity: 600
 powerProduction: 1
 itemDuration: 150
+producesPollution: false
 drawer: {
   type: DrawMulti
   drawers: [
