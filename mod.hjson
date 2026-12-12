@@ -10,4 +10,4 @@ minGameVersion: 150
 version: "0.14"
 displayName: "[P]eri[O]di[C] [O]verh[Au]l"
 subtitle: "ok"
-dependencies: ["multicrafter", "linked-logistics-v2"]
+dependencies: ["multicrafter", "linked-logistics-v2", "pollution"]
