@@ -10,6 +10,7 @@ liquidCapacity: 900
 health: 950
 rotate: true
 rotateDraw: true
+pollutionPerTick: 0.04
 
 # The library specific variables
 jsonRecipes: [
