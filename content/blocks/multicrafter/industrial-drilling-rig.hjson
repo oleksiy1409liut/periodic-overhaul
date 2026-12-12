@@ -8,6 +8,7 @@ size: 8
 itemCapacity: 100
 liquidCapacity: 600
 health: 1200
+pollutionPerTick: 0.05
 
 drawer: {
   type: DrawMulti
