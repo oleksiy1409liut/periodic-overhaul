@@ -5,6 +5,7 @@
     description: "Uses water and wood to clean the air from pollution, outputs dirty water.",
     liquidCapacity: 100
     pollutionPerTick: -0.02
+    pollutionRange: 2
 
       "consumes": {
       items: [
