@@ -24,6 +24,27 @@ growAmount: 1                # things per growth
 growRandom: true            # false = spread outward from itself; true = anywhere in range
 growUnderBuildings: true
 
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -spinner
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -spinner
+      spinSprite: true
+      rotateSpeed: 7
+      under: false
+      top: true
+    }
+  ]
+}
+
 # optional outputs besides outputItems / outputLiquids:
 # powerProduction: 0.5       # power per tick
 # heatOutput: 4              # heat for adjacent heat-using blocks
