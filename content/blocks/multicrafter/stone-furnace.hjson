@@ -7,6 +7,7 @@ description: "Smelts simple materials for better uses, requires coal."
 size: 2
 itemCapacity: 200
 health: 200
+pollutionPerTick: 0.05
 
 drawers: [
     {
