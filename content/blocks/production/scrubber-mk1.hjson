@@ -1,5 +1,5 @@
 {
-    type: "GenericCrafter",
+    type: "PollutionCrafter",
     category: "crafting",
     name: "Scrubber MK1",
     description: "Uses water and wood to clean the air from pollution, outputs dirty water.",
@@ -8,6 +8,7 @@
     pollutionRange: 2
 
       "consumes": {
+      pollution: 0.01
       items: [
       wood/1
       ]
