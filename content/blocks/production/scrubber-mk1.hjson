@@ -1,0 +1,48 @@
+{
+    type: "GenericCrafter",
+    category: "crafting",
+    name: "Scrubber MK1",
+    description: "Uses water and wood to clean the air from pollution, outputs dirty water.",
+    liquidCapacity: 100
+    pollutionPerTick: -0.02
+
+      "consumes": {
+      items: [
+      wood/1
+      ]
+      liquids: [
+      water/0.3
+      ]
+      },
+      craftTime: 120
+
+    outputLiquids: [dirty-water/0.25,],
+
+    size: 2,
+    health: 450,
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -spinner
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -spinner
+      spinSprite: true
+      rotateSpeed: 5.9
+    }
+  ]
+}
+
+    requirements: [
+        "steel-plate/10",
+        "stone/35",
+        "bronze-plate/5"
+    ],
+}
