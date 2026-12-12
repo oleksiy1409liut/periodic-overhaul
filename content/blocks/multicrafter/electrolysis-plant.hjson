@@ -8,6 +8,7 @@ size: 3
 itemCapacity: 30
 liquidcapacity: 160
 health: 425
+pollutionPerTick: 0.01
 
 # The library specific variables
 jsonRecipes: [

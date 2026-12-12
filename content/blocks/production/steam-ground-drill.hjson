@@ -4,6 +4,7 @@
     name: "Steam Ground Drill",
     description: "Uses the kinetic force of steam to rotate a drill to dig into the ground and produce ground materials.",
     liquidCapacity: 160
+    pollutionPerTick: 0.03
 
       "consumes": {
       liquids: [

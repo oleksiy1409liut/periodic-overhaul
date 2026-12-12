@@ -5,6 +5,7 @@
     description: "Bulk smelts iron and coke into steel plates, requires hot air and steel forge supply.",
     liquidCapacity: 600
     itemCapacity: 64
+    pollutionPerTick: 0.02
 
       "consumes": {
       liquids: [

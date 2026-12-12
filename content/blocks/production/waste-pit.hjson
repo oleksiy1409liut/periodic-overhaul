@@ -11,3 +11,4 @@ requirements: [
   iron-plate/35
 ]
 researchCostMultiplier: 0.5
+pollutionPerTick: 0.01
