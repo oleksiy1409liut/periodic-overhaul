@@ -6,6 +6,7 @@ size: 2
 health: 300
 requirements: [steel-plate/20, plastic-bar/5, basic-epoxy-resin/10, copper-coil/2]
 pollutionPerTick: -0.01
+squareSprite: false
 
 consumes: {
   items: [wood/1]
