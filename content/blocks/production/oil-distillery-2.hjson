@@ -7,6 +7,7 @@
     rotateDraw: true,
     liquidCapacity: 500
     liquidOutputDirections: [2,3,4],
+    pollutionPerTick: 0.01
 
       "consumes": {
       power: 0.35
