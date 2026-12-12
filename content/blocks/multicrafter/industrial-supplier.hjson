@@ -11,6 +11,7 @@ health: 300
 liquidOutputDirections: [1,]
 rotate: true
 rotateDraw: true
+pollutionPerTick: 0.01
 
 # The library specific variables
 jsonRecipes: [
