@@ -1,0 +1,51 @@
+{
+    type: "PollutionCrafter",
+    category: "crafting",
+    name: "Scrubber MK2",
+    description: "Uses coal and distilled water to filter the air to reduce pollution in a bigger radius.",
+    liquidCapacity: 100
+    pollutionPerTick: -0.04
+    pollutionRange: 4
+
+      "consumes": {
+      pollution: 0.01
+      items: [
+      coal/2
+      ]
+      liquids: [
+      distilled-water/0.3
+      ]
+      },
+      craftTime: 180
+
+    outputLiquids: [dirty-water/0.2,],
+
+    size: 2,
+    health: 600,
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -spinner
+      spinSprite: true
+      rotateSpeed: 5.9
+    }
+  ]
+}
+
+    requirements: [
+        "steel-plate/30",
+        "refined-nickel/15",
+        "plastic-bar/5",
+        "bronze-plate/10"
+    ],
+}
