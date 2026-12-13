@@ -2,6 +2,11 @@ type: TreeBlock
 name: Tree
 description: "tree"
 destructible: true
+health: 200
+takesPollutionDamage: true
+pollutionPerTick: -0.0025
+pollutionDamageThreshold: 7.5
+pollutionDamage: 5
 attributes: {
   tree: 1
 }
