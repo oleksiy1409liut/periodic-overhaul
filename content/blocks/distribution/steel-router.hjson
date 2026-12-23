@@ -1,0 +1,14 @@
+type: Router
+name: Steel Router
+description: Faster than normal routers.
+size: 1
+speed: 20
+health: 20
+itemCapacity: 1
+requirements: [
+  steel-plate/3
+]
+squareSprite: false
+category: distribution
+research: router
+researchCostMultiplier: 0.5
