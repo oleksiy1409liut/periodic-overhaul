@@ -1,0 +1,15 @@
+type: Junction
+name: Steel Junction
+description: Faster than normal junctions.
+size: 1
+speed: 20
+health: 20
+itemCapacity: 1
+requirements: [
+  steel-plate/2
+  iron-plate/1
+]
+squareSprite: false
+category: distribution
+research: router
+researchCostMultiplier: 0.5
