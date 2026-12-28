@@ -1,0 +1,15 @@
+name: Neon
+description: red 
+heatCapacity: 0.1
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.22
+coolant: false
+gas: true
+color: c85c51
+flammability: 0.0
+gasColor: ff795e
+barColor: c85c51
+incinerable: false
+lightColor: ff795e
+research: air-gas
