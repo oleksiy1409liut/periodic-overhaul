@@ -1,0 +1,13 @@
+{
+type: material
+name: Uranic Chunk
+description: Chunk of raw uranium ore.
+cost: 0.0
+color: 96f58c
+research: stainless-steel-plate
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
