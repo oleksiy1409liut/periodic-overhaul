@@ -1,0 +1,15 @@
+name: xenon
+description: green
+heatCapacity: 0.1
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.22
+coolant: false
+gas: true
+color: 62ae7f
+flammability: 0.0
+gasColor: 84f491
+barColor: 62ae7f
+incinerable: false
+lightColor: 84f491
+research: air-gas
