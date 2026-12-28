@@ -11,4 +11,4 @@ minGameVersion: 150
 version: "0.15"
 displayName: "[P]eri[O]di[C] [O]verh[Au]l"
 subtitle: "ok"
-dependencies: ["multicrafter", "linked-logistics-v2", "pollution"]
+dependencies: ["library-of-oleksia", "linked-logistics-v2", "pollution"]
