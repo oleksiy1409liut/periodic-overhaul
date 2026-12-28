@@ -70,6 +70,19 @@ jsonRecipes: [
         craftTime: 600  # = 2.5 seconds
         unlocked: true
     }
+    {
+        name: deep-mine4
+        input: {
+            items: ["stainless-steel-plate/1"]
+            liquids: ["distilled-water/0.6"]
+            power: 3.5
+        }
+        output: {
+            items: ["residue/5", "manganese-chunk/2", "magnetite-chunk/2", "phosphate-chunk/2", "sand/1", "stone/2", "uranic-chunk/6"]
+        }
+        craftTime: 600  # = 2.5 seconds
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables
