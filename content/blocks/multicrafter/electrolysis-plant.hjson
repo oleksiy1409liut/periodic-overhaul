@@ -9,6 +9,7 @@ itemCapacity: 30
 liquidcapacity: 160
 health: 425
 pollutionPerTick: 0.01
+liquidOutputDirections: [1,3,4]
 
 # The library specific variables
 jsonRecipes: [
@@ -27,6 +28,23 @@ jsonRecipes: [
 
         # This recipe will be unlocked and the player unlocks this research
         unlocked: true
+    }
+    {
+        name: distill-air
+        input: {
+            items: []
+            liquids: ["hot-air/0.4"]
+            power: 0.5
+        }
+        output: {
+            items: []
+            liquids: ["argon/0.1", "xenon/0.15", "neon/0.15"]
+        }
+        craftTime: 60  # = 2 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+        craftEffect: reactorsmoke
     }
 ]
 
