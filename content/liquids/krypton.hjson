@@ -1,0 +1,15 @@
+name: Krypton
+description: Kryptonite
+heatCapacity: 0.0
+viscosity: 0.0
+explosiveness: 0.0
+temperature: 0.22
+coolant: false
+gas: true
+color: 7457ce
+flammability: 0.0
+gasColor: 9e78dc
+barColor: 7457ce
+incinerable: false
+lightColor: 9e78dc
+research: hot-air
