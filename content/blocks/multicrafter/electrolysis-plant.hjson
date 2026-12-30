@@ -46,6 +46,23 @@ jsonRecipes: [
         unlocked: true
         craftEffect: reactorsmoke
     }
+    {
+        name: distill-air2
+        input: {
+            items: []
+            liquids: ["hot-air/0.4"]
+            power: 0.4
+        }
+        output: {
+            items: []
+            liquids: ["krypton/0.15", "xenon/0.15", "argon/0.1"]
+        }
+        craftTime: 60  # = 2 seconds
+
+        # This recipe will be unlocked and the player unlocks this research
+        unlocked: true
+        craftEffect: reactorsmoke
+    }
 ]
 
 # Back to the default game variables
